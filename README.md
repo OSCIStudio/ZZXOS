@@ -9,9 +9,9 @@ Design and Implementation of a Micro Real-Mode Operating System Based on Bare-Me
 📖 项目简介 (Introduction)
 ZZX OS 是一款基于 x86 裸机 (Bare-Metal) 架构、完全采用 16位 x86 汇编语言（Intel 语法，NASM 编译器）自主研发的极简微型操作系统内核。
 系统完全脱离现代操作系统（如 Linux、Windows）及其庞大的 C 语言运行时（C Runtime）支撑环境，直接运行于 x86 计算机的实模式 (Real Mode) 下。在小于 10KB 的二进制空间内，完整集成了自包含的 MBR Bootloader、开机 POST 硬件自检序列、开机动态 Logo 动画、双栏 TUI (Text-based User Interface) 交互 Shell，以及基于 VGA Standard Mode 13h 的纯汇编 3D 图形软渲染引擎。
-详细的技术设计文档与架构解析，请参阅我的个人博客：
+详细的技术设计文档与架构解析，请参阅：
 
-👉 www.theozheng.cn
+👉 www.osci.team
 
 ✨ 核心特性 (Key Features)
 ·	零依赖与纯汇编设计：全系统无任何外部动态库、静态库或高层次语言运行时支持，直接通过 16位 x86 汇编指令与 BIOS 中断（INT 0x10, INT 0x13, INT 0x16 等）驱动硬件。
